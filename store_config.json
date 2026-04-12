@@ -1,0 +1,11 @@
+{
+  "city": "Ahmedabad",
+  "state": "Gujarat",
+  "latitude": 23.0225,
+  "longitude": 72.5714,
+  "area_type": "Urban",
+  "urban_density": "High-density",
+  "store_type": "General Grocery",
+  "store_id": "STORE_AHM_001",
+  "operating_since": "2020-01-01"
+}

@@ -1,0 +1,13 @@
+product_id,product_name,category,shelf_life_days,is_perishable,unit_cost_inr,unit_price_inr,margin_pct,peak_season,weather_sensitivity,holiday_sensitivity,demand_velocity,store_id
+P001,Full-cream Milk (500ml),Dairy,2,True,25.0,30.0,16.7,all,medium,low,fast_moving,STORE_AHM_001
+P002,Buttermilk (200ml),Dairy,3,True,10.0,15.0,33.3,summer,high,low,fast_moving,STORE_AHM_001
+P003,Curd (400g),Dairy,5,True,30.0,40.0,25.0,summer,medium,medium,medium_moving,STORE_AHM_001
+P004,Paneer (200g),Dairy,7,True,60.0,80.0,25.0,festive,low,high,medium_moving,STORE_AHM_001
+P005,Butter (100g),Dairy,30,False,40.0,55.0,27.3,winter,medium,medium,medium_moving,STORE_AHM_001
+P006,Biscuits (assorted 100g),Snacks,180,False,15.0,20.0,25.0,all,low,medium,fast_moving,STORE_AHM_001
+P007,Namkeen (200g),Snacks,90,False,25.0,40.0,37.5,festive,low,high,medium_moving,STORE_AHM_001
+P008,Sweets / Mithai (250g),Sweets,3,True,80.0,120.0,33.3,festive,low,high,slow_moving,STORE_AHM_001
+P009,Cold Drink / Soda (600ml),Beverages,270,False,25.0,40.0,37.5,summer,high,medium,fast_moving,STORE_AHM_001
+P010,Packaged Water (1L),Beverages,365,False,10.0,20.0,50.0,summer,high,low,fast_moving,STORE_AHM_001
+P011,Bread Loaf (400g),Staples,4,True,25.0,35.0,28.6,all,low,low,fast_moving,STORE_AHM_001
+P012,Eggs (tray of 6),Staples,14,True,30.0,42.0,28.6,winter,low,low,medium_moving,STORE_AHM_001
